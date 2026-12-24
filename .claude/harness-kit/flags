@@ -1,0 +1,5 @@
+# флаги последней установки; install.sh без флагов берёт их отсюда
+--codex
+--no-gate
+--base
+claude/italian-embassy-telegram-bot-mRgzo
